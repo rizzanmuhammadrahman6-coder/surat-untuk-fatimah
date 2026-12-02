@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fatimah My Bby ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: 'DM Sans', sans-serif;
+      background: linear-gradient(135deg, #fff0f5, #fce4ec, #fff7f8);
+      color: #60434d;
+      overflow-x: hidden;
+    }
+
+    .hearts span {
+      position: fixed;
+      bottom: -50px;
+      color: rgba(221, 112, 145, 0.35);
+      font-size: 22px;
+      animation: float 12s linear infinite;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .hearts span:nth-child(1) { left: 10%; animation-delay: 0s; }
+    .hearts span:nth-child(2) { left: 30%; animation-delay: 3s; font-size: 17px; }
+    .hearts span:nth-child(3) { left: 55%; animation-delay: 6s; }
+    .hearts span:nth-child(4) { left: 75%; animation-delay: 2s; font-size: 28px; }
+    .hearts span:nth-child(5) { left: 90%; animation-delay: 5s; }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+      }
+      20% { opacity: 1; }
+      100% {
+        transform: translateY(-115vh) rotate(35deg);
+        opacity: 0;
+      }
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 760px;
+      margin: auto;
+      padding: 65px 20px;
+    }
+
+    .top {
+      text-align: center;
+      margin-bottom: 32px;
+      animation: appear 1.2s ease;
+    }
+
+    .small-heart {
+      color: #d77b98;
+      font-size: 25px;
+      margin-bottom: 15px;
+    }
+
+    .top h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(32px, 7vw, 48px);
+      font-weight: 500;
+      color: #a95170;
+      margin-bottom: 12px;
+    }
+
+    .top p {
+      font-size: 14px;
+      letter-spacing: 2px;
+      color: #a77a89;
+    }
+
+    .letter {
+      background: rgba(255, 255, 255, 0.82);
+      padding: 42px;
+      border-radius: 22px;
+      border: 1px solid rgba(221, 160, 180, 0.35);
+      box-shadow: 0 15px 45px rgba(165, 95, 120, 0.12);
+      animation: appear 1.6s ease;
+    }
+
+    .letter h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 27px;
+      font-weight: 500;
+      color: #a95170;
+      margin-bottom: 27px;
+      text-align: center;
+    }
+
+    .letter p {
+      font-size: 15px;
+      line-height: 1.95;
+      margin-bottom: 21px;
+      text-align: left;
+      color: #70535e;
+    }
+
+    .letter .closing {
+      text-align: center;
+      color: #bd6684;
+      font-family: 'Playfair Display', serif;
+      font-size: 23px;
+      margin-top: 30px;
+      margin-bottom: 0;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 30px;
+      color: #ad8290;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 45px 15px;
+      }
+
+      .letter {
+        padding: 28px 22px;
+      }
+
+      .letter p {
+        font-size: 14px;
+      }
+
+      .letter h2 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="hearts">
+    <span>♡</span>
+    <span>♥</span>
+    <span>♡</span>
+    <span>♥</span>
+    <span>♡</span>
+  </div>
+
+  <main class="container">
+
+    <header class="top">
+      <div class="small-heart">♡</div>
+      <h1>Good Morning Sayang</h1>
+      <p>A LITTLE MESSAGE FOR SOMEONE SPECIAL</p>
+    </header>
+
+    <section class="letter">
+
+      <h2>To My Dear Fatimah...</h2>
+
+      <p>
+        Aku bukan orang yang gampang bilang kalau seseorang punya arti
+        besar dalam hidup aku. But somehow, kamu berhasil jadi pengecualian.
+      </p>
+
+      <p>
+        Lucu juga, dari sekian banyak orang yang suka sama kamu,
+        ternyata aku yang dipertemukan sama kamu. And honestly,
+        I couldn't ask for a better timing.
+      </p>
+
+      <p>
+        Aku beruntung bisa kenal kamu, bisa punya kesempatan buat
+        sayang sama kamu, dan bisa mengenal sisi-sisi kamu yang
+        mungkin nggak semua orang tahu.
+      </p>
+
+      <p>
+        Aku nggak butuh hubungan yang terlihat perfect di mata
+        orang lain. I just want something real, something peaceful,
+        and something worth fighting for.
+      </p>
+
+      <p>
+        Aku sayang sama kamu, Fatimah. Simple as that.
+      </p>
+
+      <p>
+        No need for fancy words, no need for unnecessary promises.
+        Aku cuma ingin kamu tahu bahwa kehadiran kamu bukan sesuatu
+        yang aku anggap biasa.
+      </p>
+
+      <p>
+        Kayanya mau di ulang ratusan kalipun aku akan tetap milih
+        kamu by.
+      </p>
+
+      <p>
+        I don't take you for granted, and I hope you never have
+        to question your place in my life.
+      </p>
+
+      <p class="closing">
+        With love, always. ♡
+      </p>
+
+    </section>
+
+    <footer class="footer">
+      MADE WITH LOVE, JUST FOR YOU ♡
+    </footer>
+
+  </main>
+
+</body>
+</html>
